@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destination | Travel Agency</title>
+
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="assets/css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="assets/css/aos.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/leaflet.css">
+</head>
+
+<body>
+    <!-- Back to top button -->
+    <div class="back-to-top"><img src="assets/images/aeroplane.png" alt=""></div>
+    <header class="header">
+        <div class="container">
+            <div class="flex-div">
+                <a href="index.html" class="logo">
+                    <div class="icon"><i class="fa-solid fa-suitcase"></i></div>
+                    <div class="text">ALTO <span>TRAVEL</span></div>
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destination.html" class="active">Destinations </a></li>
+                        <li><a href="packages.html">Tours & Packages </a></li>
+                        <li><a href="about.html">About Us </a></li>
+                        <li><a href="blog.html">Blog </a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-div">
+                    <button class="menu-icon" id="menu-icon">
+                        <svg viewBox="0 0 32 32">
+                            <path class="line line-top-bottom"
+                                d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22">
+                            </path>
+                            <path class="line" d="M7 16 27 16"></path>
+                        </svg>
+                    </button>
+                    <div class="mobile-menu">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="destination.html">Destinations </a></li>
+                            <li><a href="packages.html">Tours & Packages </a></li>
+                            <li><a href="about.html">About Us </a></li>
+                            <li><a href="blog.html">Blog </a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="breadcrumb-section p-100">
+            <div class="container">
+                <nav class="breadcrumb">
+                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                    <span class="divider">/</span>
+                    <span class="current">Tours & Packages</span>
+                </nav>
+                <h1 class="breadcrumb-title">Discover Destinations That Inspire You</h1>
+                <p class="breadcrumb-subtitle">Beaches, mountains, heritage cities or romantic getaways — explore places
+                    that match your travel mood.</p>
+            </div>
+        </section>
+        <section class="travel-by-mood m-100">
+            <div class="container">
+                <div class="section-title">
+                    <h2 class="main-title" data-aos="fade-up" data-aos-delay="300">🇮🇳 Travel by Mood (India Edition)
+                    </h2>
+                    <p class="description" data-aos="fade-up" data-aos-delay="600">Discover India’s hidden gems based on
+                        your travel style</p>
+                </div>
+
+                <div class="mood-grid">
+                    <div class="mood-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="icon"><img src="assets/images/d-icon1.png" alt=""></div>
+                        <h3>Relax & Unwind</h3>
+                        <ul>
+                            <li>Gokarna, Karnataka</li>
+                            <li>Varkala, Kerala</li>
+                            <li>Diu, Gujarat</li>
+                        </ul>
+                    </div>
+
+                    <div class="mood-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="icon"><img src="assets/images/d-icon2.png" alt=""></div>
+                        <h3>Adventure Seeker</h3>
+                        <ul>
+                            <li>Ziro Valley, Arunachal</li>
+                            <li>Tawang, Arunachal</li>
+                            <li>Spiti Valley, Himachal</li>
+                        </ul>
+                    </div>
+
+                    <div class="mood-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="icon"><img src="assets/images/d-icon3.png" alt=""></div>
+                        <h3>Romantic Escape</h3>
+                        <ul>
+                            <li>Coorg, Karnataka</li>
+                            <li>Munnar, Kerala</li>
+                            <li>Alleppey, Kerala</li>
+                        </ul>
+                    </div>
+
+                    <div class="mood-card" data-aos="fade-up" data-aos-delay="600">
+                        <div class="icon"><img src="assets/images/d-icon4.png" alt=""></div>
+                        <h3>Cultural Explorer</h3>
+                        <ul>
+                            <li>Hampi, Karnataka</li>
+                            <li>Khajuraho, Madhya Pradesh</li>
+                            <li>Varanasi, Uttar Pradesh</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="best-time-rail p-100 m-100">
+            <div class="container">
+                <div class="section-title">
+                    <h2 class="main-title" data-aos="fade-up" data-aos-delay="300">Best Time to Visit</h2>
+                    <p class="description" data-aos="fade-up" data-aos-delay="600">Plan by season, not guesswork. Slide
+                        along the rail to see where each month
+                        shines.
+                    </p>
+                </div>
+                <div class="months">
+                    <span class="active">Jan</span><span>Feb</span><span>Mar</span><span>Apr</span>
+                    <span>May</span><span>Jun</span><span>Jul</span><span>Aug</span>
+                    <span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+                </div>
+
+                <div class="season-rail">
+                    <div class="place-div">
+                        <div class="place-list">
+                            <div class="list-item" data-lat="26.9124" data-lng="75.7873">Jaipur, Rajasthan</div>
+                            <div class="list-item" data-lat="15.2993" data-lng="74.1240">Goa</div>
+                            <div class="list-item" data-lat="10.0892" data-lng="77.0597">Munnar, Kerala</div>
+                            <div class="list-item" data-lat="28.6139" data-lng="77.2090">Delhi</div>
+                            <div class="list-item" data-lat="27.1767" data-lng="78.0081">Agra, Uttar Pradesh</div>
+                            <div class="list-item" data-lat="26.9157" data-lng="70.9083">Jaisalmer, Rajasthan</div>
+                        </div>
+                    </div>
+                    <div id="map"></div>
+                </div>
+            </div>
+        </section>
+        <section class="inspire-section m-100">
+            <div class="container">
+                <div class="section-title">
+                    <h2 class="main-title" data-aos="fade-up" data-aos-delay="300">Not Sure Where to Go?</h2>
+                    <p class="description" data-aos="fade-up" data-aos-delay="600">Click the button for a surprise
+                        destination!</p>
+                </div>
+                <div class="inspire-me">
+                    <button id="inspireBtn" class="inspire-button" data-aos="fade-up" data-aos-delay="800">✨ Inspire
+                        Me</button>
+                    <div id="inspireResult" class="destination" data-aos="fade-up" data-aos-delay="1000">Click the
+                        button for a surprise destination!</div>
+                </div>
+            </div>
+        </section>
+        <section class="top-destinations m-100">
+            <div class="container">
+                <div class="section-title">
+                    <h2 class="main-title" data-aos="fade-up" data-aos-delay="300">Top Destinations</h2>
+                    <p class="description" data-aos="fade-up" data-aos-delay="600">Explore the most popular destinations
+                        loved by travelers this year!</p>
+                </div>
+                <div class="destination-grid">
+                    <div class="destination-card" data-aos="zoom-in" data-aos-delay="300">
+                        <img src="assets/images/top-img1.jpg" alt="Bali">
+                        <div class="overlay">
+                            <span class="tag">Asia</span>
+                            <h3>Bali</h3>
+                        </div>
+                    </div>
+
+                    <div class="destination-card tall" data-aos="zoom-in" data-aos-delay="600">
+                        <img src="assets/images/top-img3.jpg" alt="Thailand">
+                        <div class="overlay">
+                            <span class="tag">Adventure</span>
+                            <h3>Chiang Mai</h3>
+                        </div>
+                    </div>
+
+                    <div class="destination-card wide" data-aos="zoom-in" data-aos-delay="300">
+                        <img src="assets/images/top-img4.jpg" alt="Cappadocia">
+                        <div class="overlay">
+                            <span class="tag">Culture</span>
+                            <h3>Cappadocia</h3>
+                        </div>
+                    </div>
+
+                    <div class="destination-card" data-aos="zoom-in" data-aos-delay="300">
+                        <img src="assets/images/top-img2.jpg" alt="Kyoto">
+                        <div class="overlay">
+                            <span class="tag">Heritage</span>
+                            <h3>Kyoto</h3>
+                        </div>
+                    </div>
+
+                    <div class="destination-card" data-aos="zoom-in" data-aos-delay="600">
+                        <img src="assets/images/top-img5.jpg" alt="Maldives">
+                        <div class="overlay">
+                            <span class="tag">Luxury</span>
+                            <h3>Maldives</h3>
+                        </div>
+                    </div>
+
+                    <div class="destination-card" data-aos="zoom-in" data-aos-delay="300">
+                        <img src="assets/images/top-img6.jpg" alt="Paris">
+                        <div class="overlay">
+                            <span class="tag">Luxury</span>
+                            <h3>Paris</h3>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-top p-100">
+            <div class="container footer-grid">
+                <div class="footer-part">
+                    <a href="index.html" class="logo">
+                        <div class="icon"><i class="fa-solid fa-suitcase"></i></div>
+                        <div class="text">ALTO <span>TRAVEL</span></div>
+                    </a>
+                    <p class="description">Your trusted travel partner for curated experiences, budget-friendly
+                        packages, and memories that last a lifetime. Let’s explore the world together!</p>
+
+                </div>
+                <div class="footer-part">
+                    <h4>Quick Links</h4>
+                    <ul class="links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="packages.html">Popular Packages</a></li>
+                        <li><a href="destination.html">Destinations</a></li>
+                        <li><a href="blog.html">Travel Blog</a></li>
+                        <li><a href="conatct.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-part">
+                    <h4>Contact Us</h4>
+                    <ul class="contact">
+                        <li><a href="tel:+919876543210"><i class="fas fa-phone-alt"></i><span> +91 98765
+                                    43210</span></a></li>
+                        <li><a href="mailto:info@altotravel."><i
+                                    class="fas fa-envelope"></i><span>info@altotravel.com</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="flex-div">
+                    <ul class="social-links">
+                        <li><a href="##"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="##"><i class="fab fa-instagram"></i></a></li>
+                        <li><a href="##"><i class="fab fa-youtube"></i></a></li>
+                    </ul>
+                    <p>© 2025 ALTO TRAVEL. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+
+
+        <script src="assets/js/jquery-3.6.0.min.js"></script>
+        <script src="assets/js/lenis.min.js"></script>
+        <script src="assets/js/aos.js"></script>
+        <script src="assets/js/owl.carousel.min.js"></script>
+
+        <script src="assets/js/gsap.min.js"></script>
+        <script src="assets/js/ScrollTrigger.min.js"></script>
+
+        <script src="assets/js/lenis.min.js"></script>
+        <script src="assets/js/leaflet.js"></script>
+
+        <script src="assets/js/script.js"></script>
+
+        <script> 
+
+            // map section
+            const map = L.map('map', { zoomControl: false }).setView([22.5, 79], 5);
+
+            L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+                attribution: 'Tiles &copy; Esri &mdash; Sources: Esri, DeLorme, NAVTEQ',
+                maxZoom: 19
+            }).addTo(map);
+
+
+            L.control.zoom({ position: 'bottomright' }).addTo(map);
+
+            function markerIcon() {
+                return L.divIcon({
+                    className: 'grad-pin',
+                    html: `<span style="display:inline-block;width:14px;height:14px;
+              border-radius:999px;background: radial-gradient(circle at 30% 30%, #5eead4, #a78bfa);
+              box-shadow:0 0 10px rgba(94,234,212,.8);"></span>`,
+                    iconSize: [14, 14],
+                    iconAnchor: [7, 7]
+                });
+            }
+
+            document.querySelectorAll('.list-item').forEach(item => {
+                const lat = parseFloat(item.dataset.lat);
+                const lng = parseFloat(item.dataset.lng);
+                const name = item.innerText;
+
+                const marker = L.marker([lat, lng], { icon: markerIcon() }).addTo(map);
+                marker.bindTooltip(name);
+
+                item.addEventListener('mouseenter', () => {
+                    map.flyTo([lat, lng], 6, { duration: 0.8 });
+                    marker.openTooltip();
+                });
+                item.addEventListener('mouseleave', () => marker.closeTooltip());
+                item.addEventListener('click', () => map.flyTo([lat, lng], 7, { duration: 0.8 }));
+            });
+
+
+            // suggestion places
+            const destinations = [
+                "🏖️ Bali – Tropical paradise calling you!",
+                "🌆 Dubai – Luxury meets adventure.",
+                "🏔️ Switzerland – Breathtaking mountain views.",
+                "🌸 Japan – Cherry blossoms & culture.",
+                "🌊 Maldives – Ocean villas & sunsets."
+            ];
+
+            document.getElementById("inspireBtn").addEventListener("click", () => {
+                const random = destinations[Math.floor(Math.random() * destinations.length)];
+                document.getElementById("inspireResult").textContent = random;
+            });
+
+        </script>
+</body>
+
+</html>
